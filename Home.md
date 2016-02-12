@@ -1,7 +1,7 @@
 ConnectionPoolHeatMapChart
 Heat Map Chart for Connection Pool.  
 This Chart will let the user to visualize how much of the connections are beings used.  
-The Chart plays animations when it loads.  
+The Chart plays animations when it loads. Here is a [Sample Demo](http://vsvarun.github.io/ConnectionPoolHeatMapChart/).  
 This is very simplied by directly accepting a Connection Pool Status object.  
 
 :::Html:::
