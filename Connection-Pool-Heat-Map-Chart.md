@@ -33,8 +33,11 @@ This is very simplied by directly accepting a Connection Pool Status object.
         waitingConnections: 30
     };
 
-    // To invoke
-    connectionPoolHeatMap('#ConnectionPoolHeatMap', connectionPoolStatus);
+    // To invoke with Animation
+    connectionPoolHeatMap('#ConnectionPoolHeatMap', connectionPoolStatus, true);
+
+    // To invoke without Animation
+    connectionPoolHeatMap('#ConnectionPoolHeatMap', connectionPoolStatus, false);
 
 :::Output:::
 
